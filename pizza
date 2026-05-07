@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <h1>Pizza</h1>
+</head>
+<body>
+    <h2>Here is a magharita pizza. It is made from dough, tomato sauce and cheese.</h2>
+    <img src="https://cdn.uengage.io/uploads/5/image-342266-1715596630.png" alt="Magharita">
+</body>
+
+
+<body>
+    <h2>Here is a pepporoni pizza. Its toppings are cheese and pepporoni</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjIg7PcaSk1ypBemQ0CcziyjsS4K8UJKZbCQ&s" alt="pepporoni pizza">
+</body>
+
+
+<h2>That all Bye</h2>
+</html>
